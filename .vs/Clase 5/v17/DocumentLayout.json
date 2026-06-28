@@ -1,0 +1,887 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\mdpi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:mdpi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\interfaces\\ipersona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:interfaces\\ipersona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\collections\\pila.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:collections\\pila.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\collections\\conjunto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:collections\\conjunto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\collections\\coleccionmultiple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:collections\\coleccionmultiple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\collections\\cola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:collections\\cola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\adapter\\alumnoadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:adapter\\alumnoadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\models\\lectordedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:models\\lectordedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\models\\numero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:models\\numero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:models\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\models\\profesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:models\\profesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\proxy\\alumnoproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:proxy\\alumnoproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\strategy\\porantiguedad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:strategy\\porantiguedad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\strategy\\porcalificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:strategy\\porcalificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\strategy\\pordni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:strategy\\pordni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\strategy\\porlegajo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:strategy\\porlegajo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\strategy\\pornombre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:strategy\\pornombre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\strategy\\porpromedio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:strategy\\porpromedio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\models\\generadordedatosaleatorios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:models\\generadordedatosaleatorios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\models\\aula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:models\\aula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\models\\alumnomuyestudioso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:models\\alumnomuyestudioso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\models\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:models\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\iterator\\iteradordepila.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:iterator\\iteradordepila.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\iterator\\iteradordelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:iterator\\iteradordelista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\iterator\\iteradordecoleccionmultiple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:iterator\\iteradordecoleccionmultiple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\iterator\\iteradordecola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:iterator\\iteradordecola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\interfaces\\iordenenaula2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:interfaces\\iordenenaula2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\interfaces\\iordenenaula1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:interfaces\\iordenenaula1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\interfaces\\iordenable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:interfaces\\iordenable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\interfaces\\iobservador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:interfaces\\iobservador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\interfaces\\iobservado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:interfaces\\iobservado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\interfaces\\iiterador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:interfaces\\iiterador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\interfaces\\iiterable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:interfaces\\iiterable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\interfaces\\iestrategia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:interfaces\\iestrategia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\interfaces\\icoleccionable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:interfaces\\icoleccionable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\interfaces\\ialumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:interfaces\\ialumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\interfaces\\comparable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:interfaces\\comparable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\factory\\studentstudiousfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:factory\\studentstudiousfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\factory\\studentsfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:factory\\studentsfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\factory\\fabricadeprofesores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:factory\\fabricadeprofesores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\factory\\fabricadenumeros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:factory\\fabricadenumeros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\factory\\fabricadecomparables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:factory\\fabricadecomparables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\factory\\fabricadealumnosestudiosos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:factory\\fabricadealumnosestudiosos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\factory\\fabricadealumnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:factory\\fabricadealumnos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\decorator\\decoradornotaletras.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:decorator\\decoradornotaletras.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\decorator\\decoradornotaestado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:decorator\\decoradornotaestado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\decorator\\decoradorlegajo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:decorator\\decoradorlegajo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\decorator\\decoradorcuadro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:decorator\\decoradorcuadro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\decorator\\decoradoralumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:decorator\\decoradoralumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\command\\ordenllegaalumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:command\\ordenllegaalumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\command\\ordeninicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:command\\ordeninicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\command\\ordenaulallena.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:command\\ordenaulallena.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|c:\\users\\casa\\desktop\\metodologia i trabajo final\\clase 5\\clase 5.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{876E3333-1D49-CC28-0DB3-1D174339B423}|Clase 5.csproj|solutionrelative:clase 5.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PorCalificacion.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Strategy\\PorCalificacion.cs",
+              "RelativeDocumentMoniker": "Strategy\\PorCalificacion.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Strategy\\PorCalificacion.cs",
+              "RelativeToolTip": "Strategy\\PorCalificacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:04:39.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PorDni.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Strategy\\PorDni.cs",
+              "RelativeDocumentMoniker": "Strategy\\PorDni.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Strategy\\PorDni.cs",
+              "RelativeToolTip": "Strategy\\PorDni.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:04:41.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PorLegajo.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Strategy\\PorLegajo.cs",
+              "RelativeDocumentMoniker": "Strategy\\PorLegajo.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Strategy\\PorLegajo.cs",
+              "RelativeToolTip": "Strategy\\PorLegajo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:04:48.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PorNombre.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Strategy\\PorNombre.cs",
+              "RelativeDocumentMoniker": "Strategy\\PorNombre.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Strategy\\PorNombre.cs",
+              "RelativeToolTip": "Strategy\\PorNombre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:04:56.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PorPromedio.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Strategy\\PorPromedio.cs",
+              "RelativeDocumentMoniker": "Strategy\\PorPromedio.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Strategy\\PorPromedio.cs",
+              "RelativeToolTip": "Strategy\\PorPromedio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:05:04.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MDPI.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\MDPI.cs",
+              "RelativeDocumentMoniker": "MDPI.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\MDPI.cs",
+              "RelativeToolTip": "MDPI.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:05:11.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:56:26.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AlumnoAdapter.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Adapter\\AlumnoAdapter.cs",
+              "RelativeDocumentMoniker": "Adapter\\AlumnoAdapter.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Adapter\\AlumnoAdapter.cs",
+              "RelativeToolTip": "Adapter\\AlumnoAdapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:57:40.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cola.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Collections\\Cola.cs",
+              "RelativeDocumentMoniker": "Collections\\Cola.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Collections\\Cola.cs",
+              "RelativeToolTip": "Collections\\Cola.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:57:50.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ColeccionMultiple.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Collections\\ColeccionMultiple.cs",
+              "RelativeDocumentMoniker": "Collections\\ColeccionMultiple.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Collections\\ColeccionMultiple.cs",
+              "RelativeToolTip": "Collections\\ColeccionMultiple.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:58:03.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Conjunto.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Collections\\Conjunto.cs",
+              "RelativeDocumentMoniker": "Collections\\Conjunto.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Collections\\Conjunto.cs",
+              "RelativeToolTip": "Collections\\Conjunto.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAywAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:58:46.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pila.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Collections\\Pila.cs",
+              "RelativeDocumentMoniker": "Collections\\Pila.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Collections\\Pila.cs",
+              "RelativeToolTip": "Collections\\Pila.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:58:57.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPersona.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IPersona.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IPersona.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IPersona.cs",
+              "RelativeToolTip": "Interfaces\\IPersona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:02:41.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PorAntiguedad.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Strategy\\PorAntiguedad.cs",
+              "RelativeDocumentMoniker": "Strategy\\PorAntiguedad.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Strategy\\PorAntiguedad.cs",
+              "RelativeToolTip": "Strategy\\PorAntiguedad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:04:38.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AlumnoProxy.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Proxy\\AlumnoProxy.cs",
+              "RelativeDocumentMoniker": "Proxy\\AlumnoProxy.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Proxy\\AlumnoProxy.cs",
+              "RelativeToolTip": "Proxy\\AlumnoProxy.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:04:26.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Profesor.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\Profesor.cs",
+              "RelativeDocumentMoniker": "Models\\Profesor.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\Profesor.cs",
+              "RelativeToolTip": "Models\\Profesor.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:04:17.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\Persona.cs",
+              "RelativeDocumentMoniker": "Models\\Persona.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\Persona.cs",
+              "RelativeToolTip": "Models\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:04:09.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Numero.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\Numero.cs",
+              "RelativeDocumentMoniker": "Models\\Numero.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\Numero.cs",
+              "RelativeToolTip": "Models\\Numero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:04:02.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LectorDeDatos.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\LectorDeDatos.cs",
+              "RelativeDocumentMoniker": "Models\\LectorDeDatos.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\LectorDeDatos.cs",
+              "RelativeToolTip": "Models\\LectorDeDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:04:01.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GeneradorDeDatosAleatorios.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\GeneradorDeDatosAleatorios.cs",
+              "RelativeDocumentMoniker": "Models\\GeneradorDeDatosAleatorios.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\GeneradorDeDatosAleatorios.cs",
+              "RelativeToolTip": "Models\\GeneradorDeDatosAleatorios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:03:30.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Aula.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\Aula.cs",
+              "RelativeDocumentMoniker": "Models\\Aula.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\Aula.cs",
+              "RelativeToolTip": "Models\\Aula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:03:07.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AlumnoMuyEstudioso.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\AlumnoMuyEstudioso.cs",
+              "RelativeDocumentMoniker": "Models\\AlumnoMuyEstudioso.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\AlumnoMuyEstudioso.cs",
+              "RelativeToolTip": "Models\\AlumnoMuyEstudioso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:03:05.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\Alumno.cs",
+              "RelativeDocumentMoniker": "Models\\Alumno.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Models\\Alumno.cs",
+              "RelativeToolTip": "Models\\Alumno.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:02:56.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IteradorDePila.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Iterator\\IteradorDePila.cs",
+              "RelativeDocumentMoniker": "Iterator\\IteradorDePila.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Iterator\\IteradorDePila.cs",
+              "RelativeToolTip": "Iterator\\IteradorDePila.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:02:54.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IteradorDeLista.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Iterator\\IteradorDeLista.cs",
+              "RelativeDocumentMoniker": "Iterator\\IteradorDeLista.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Iterator\\IteradorDeLista.cs",
+              "RelativeToolTip": "Iterator\\IteradorDeLista.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:02:53.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IteradorDeColeccionMultiple.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Iterator\\IteradorDeColeccionMultiple.cs",
+              "RelativeDocumentMoniker": "Iterator\\IteradorDeColeccionMultiple.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Iterator\\IteradorDeColeccionMultiple.cs",
+              "RelativeToolTip": "Iterator\\IteradorDeColeccionMultiple.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:02:50.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IteradorDeCola.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Iterator\\IteradorDeCola.cs",
+              "RelativeDocumentMoniker": "Iterator\\IteradorDeCola.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Iterator\\IteradorDeCola.cs",
+              "RelativeToolTip": "Iterator\\IteradorDeCola.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:02:43.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IOrdenEnAula2.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IOrdenEnAula2.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IOrdenEnAula2.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IOrdenEnAula2.cs",
+              "RelativeToolTip": "Interfaces\\IOrdenEnAula2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:02:40.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IOrdenEnAula1.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IOrdenEnAula1.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IOrdenEnAula1.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IOrdenEnAula1.cs",
+              "RelativeToolTip": "Interfaces\\IOrdenEnAula1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:02:39.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IOrdenable.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IOrdenable.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IOrdenable.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IOrdenable.cs",
+              "RelativeToolTip": "Interfaces\\IOrdenable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:02:31.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IObservador.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IObservador.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IObservador.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IObservador.cs",
+              "RelativeToolTip": "Interfaces\\IObservador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:02:30.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IObservado.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IObservado.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IObservado.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IObservado.cs",
+              "RelativeToolTip": "Interfaces\\IObservado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:02:28.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IIterador.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IIterador.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IIterador.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IIterador.cs",
+              "RelativeToolTip": "Interfaces\\IIterador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:02:19.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IIterable.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IIterable.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IIterable.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IIterable.cs",
+              "RelativeToolTip": "Interfaces\\IIterable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:02:10.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IEstrategia.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IEstrategia.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IEstrategia.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IEstrategia.cs",
+              "RelativeToolTip": "Interfaces\\IEstrategia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:01:56.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IColeccionable.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IColeccionable.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IColeccionable.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IColeccionable.cs",
+              "RelativeToolTip": "Interfaces\\IColeccionable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:01:47.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IAlumno.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IAlumno.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IAlumno.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\IAlumno.cs",
+              "RelativeToolTip": "Interfaces\\IAlumno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:01:42.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Comparable.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\Comparable.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Comparable.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Interfaces\\Comparable.cs",
+              "RelativeToolTip": "Interfaces\\Comparable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:01:33.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "StudentStudiousFactory.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\StudentStudiousFactory.cs",
+              "RelativeDocumentMoniker": "Factory\\StudentStudiousFactory.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\StudentStudiousFactory.cs",
+              "RelativeToolTip": "Factory\\StudentStudiousFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:01:29.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "StudentsFactory.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\StudentsFactory.cs",
+              "RelativeDocumentMoniker": "Factory\\StudentsFactory.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\StudentsFactory.cs",
+              "RelativeToolTip": "Factory\\StudentsFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:01:28.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FabricaDeProfesores.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\FabricaDeProfesores.cs",
+              "RelativeDocumentMoniker": "Factory\\FabricaDeProfesores.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\FabricaDeProfesores.cs",
+              "RelativeToolTip": "Factory\\FabricaDeProfesores.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:01:26.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FabricaDeNumeros.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\FabricaDeNumeros.cs",
+              "RelativeDocumentMoniker": "Factory\\FabricaDeNumeros.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\FabricaDeNumeros.cs",
+              "RelativeToolTip": "Factory\\FabricaDeNumeros.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:01:23.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FabricaDeComparables.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\FabricaDeComparables.cs",
+              "RelativeDocumentMoniker": "Factory\\FabricaDeComparables.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\FabricaDeComparables.cs",
+              "RelativeToolTip": "Factory\\FabricaDeComparables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:00:58.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FabricaDeAlumnosEstudiosos.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\FabricaDeAlumnosEstudiosos.cs",
+              "RelativeDocumentMoniker": "Factory\\FabricaDeAlumnosEstudiosos.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\FabricaDeAlumnosEstudiosos.cs",
+              "RelativeToolTip": "Factory\\FabricaDeAlumnosEstudiosos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T22:01:00.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "FabricaDeAlumnos.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\FabricaDeAlumnos.cs",
+              "RelativeDocumentMoniker": "Factory\\FabricaDeAlumnos.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Factory\\FabricaDeAlumnos.cs",
+              "RelativeToolTip": "Factory\\FabricaDeAlumnos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:59:28.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "DecoradorNotaLetras.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Decorator\\DecoradorNotaLetras.cs",
+              "RelativeDocumentMoniker": "Decorator\\DecoradorNotaLetras.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Decorator\\DecoradorNotaLetras.cs",
+              "RelativeToolTip": "Decorator\\DecoradorNotaLetras.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:59:19.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "DecoradorNotaEstado.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Decorator\\DecoradorNotaEstado.cs",
+              "RelativeDocumentMoniker": "Decorator\\DecoradorNotaEstado.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Decorator\\DecoradorNotaEstado.cs",
+              "RelativeToolTip": "Decorator\\DecoradorNotaEstado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:59:18.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "DecoradorLegajo.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Decorator\\DecoradorLegajo.cs",
+              "RelativeDocumentMoniker": "Decorator\\DecoradorLegajo.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Decorator\\DecoradorLegajo.cs",
+              "RelativeToolTip": "Decorator\\DecoradorLegajo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:59:15.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DecoradorCuadro.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Decorator\\DecoradorCuadro.cs",
+              "RelativeDocumentMoniker": "Decorator\\DecoradorCuadro.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Decorator\\DecoradorCuadro.cs",
+              "RelativeToolTip": "Decorator\\DecoradorCuadro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:59:13.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DecoradorAlumno.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Decorator\\DecoradorAlumno.cs",
+              "RelativeDocumentMoniker": "Decorator\\DecoradorAlumno.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Decorator\\DecoradorAlumno.cs",
+              "RelativeToolTip": "Decorator\\DecoradorAlumno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:59:11.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "OrdenLlegaAlumno.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Command\\OrdenLlegaAlumno.cs",
+              "RelativeDocumentMoniker": "Command\\OrdenLlegaAlumno.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Command\\OrdenLlegaAlumno.cs",
+              "RelativeToolTip": "Command\\OrdenLlegaAlumno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:59:09.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "OrdenInicio.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Command\\OrdenInicio.cs",
+              "RelativeDocumentMoniker": "Command\\OrdenInicio.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Command\\OrdenInicio.cs",
+              "RelativeToolTip": "Command\\OrdenInicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:59:08.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "OrdenAulaLlena.cs",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Command\\OrdenAulaLlena.cs",
+              "RelativeDocumentMoniker": "Command\\OrdenAulaLlena.cs",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Command\\OrdenAulaLlena.cs",
+              "RelativeToolTip": "Command\\OrdenAulaLlena.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T21:59:07.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Clase 5.csproj",
+              "DocumentMoniker": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Clase 5.csproj",
+              "RelativeDocumentMoniker": "Clase 5.csproj",
+              "ToolTip": "C:\\Users\\casa\\Desktop\\Metodologia I Trabajo Final\\Clase 5\\Clase 5.csproj",
+              "RelativeToolTip": "Clase 5.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-27T21:52:00.629Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

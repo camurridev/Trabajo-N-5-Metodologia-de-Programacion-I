@@ -1,0 +1,14 @@
+/home/daniel/Descargas/Clase 5/bin/Debug/net8.0/Clase 5
+/home/daniel/Descargas/Clase 5/bin/Debug/net8.0/Clase 5.deps.json
+/home/daniel/Descargas/Clase 5/bin/Debug/net8.0/Clase 5.runtimeconfig.json
+/home/daniel/Descargas/Clase 5/bin/Debug/net8.0/Clase 5.dll
+/home/daniel/Descargas/Clase 5/bin/Debug/net8.0/Clase 5.pdb
+/home/daniel/Descargas/Clase 5/obj/Debug/net8.0/Clase 5.GeneratedMSBuildEditorConfig.editorconfig
+/home/daniel/Descargas/Clase 5/obj/Debug/net8.0/Clase 5.AssemblyInfoInputs.cache
+/home/daniel/Descargas/Clase 5/obj/Debug/net8.0/Clase 5.AssemblyInfo.cs
+/home/daniel/Descargas/Clase 5/obj/Debug/net8.0/Clase 5.csproj.CoreCompileInputs.cache
+/home/daniel/Descargas/Clase 5/obj/Debug/net8.0/Clase 5.dll
+/home/daniel/Descargas/Clase 5/obj/Debug/net8.0/refint/Clase 5.dll
+/home/daniel/Descargas/Clase 5/obj/Debug/net8.0/Clase 5.pdb
+/home/daniel/Descargas/Clase 5/obj/Debug/net8.0/Clase 5.genruntimeconfig.cache
+/home/daniel/Descargas/Clase 5/obj/Debug/net8.0/ref/Clase 5.dll

@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Adapter",
+    "\\Command",
+    "\\Decorator",
+    "\\Factory",
+    "\\Interfaces",
+    "\\Iterator",
+    "\\Models",
+    "\\Proxy",
+    "\\Strategy"
+  ],
+  "SelectedNode": "\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}
